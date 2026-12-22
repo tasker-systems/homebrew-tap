@@ -8,11 +8,11 @@ class TemperAT06 < Formula
   # and Windows stay on the script installers.
   if OS.mac?
     depends_on arch: :arm64
-    url "https://github.com/tasker-systems/temper/releases/download/v0.6.6/temper-v0.6.6-aarch64-apple-darwin.tar.gz"
-    sha256 "0e76a809b2be97032466882d7cf86b13b924918f69eb3fc92dab5850c0bfeef2"
+    url "https://github.com/tasker-systems/temper/releases/download/v0.6.7/temper-v0.6.7-aarch64-apple-darwin.tar.gz"
+    sha256 "c59ed8d02f6ed97eef0adee4dfe8afa11e2fc5de3ffd554d7fc264ea80c73c08"
   else
-    url "https://github.com/tasker-systems/temper/releases/download/v0.6.6/temper-v0.6.6-x86_64-unknown-linux-gnu.tar.gz"
-    sha256 "9293979e2057c15b7d9ae0d7db4b9434fa19fa3891437f6b64411a6577cac014"
+    url "https://github.com/tasker-systems/temper/releases/download/v0.6.7/temper-v0.6.7-x86_64-unknown-linux-gnu.tar.gz"
+    sha256 "3894a2d4bc359bda9ceb93671785585d9eba53c0900b8125895c72fc195b2443"
   end
 
   def install
